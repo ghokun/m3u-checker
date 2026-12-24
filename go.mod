@@ -6,14 +6,14 @@ require gopkg.in/vansante/go-ffprobe.v2 v2.3.0
 
 require (
 	github.com/jamesnetherton/m3u v0.4.0
-	github.com/nao1215/markdown v0.10.0
+	github.com/nao1215/markdown v1.3.2
 	github.com/urfave/cli/v2 v2.27.7
 )
 
 require (
-	github.com/clipperhouse/displaywidth v0.3.1 // indirect
+	github.com/clipperhouse/displaywidth v0.11.0 // indirect
 	github.com/clipperhouse/stringish v0.1.1 // indirect
-	github.com/clipperhouse/uax29/v2 v2.2.0 // indirect
+	github.com/clipperhouse/uax29/v2 v2.7.0 // indirect
 	github.com/fatih/color v1.15.0 // indirect
 	github.com/mattn/go-colorable v0.1.13 // indirect
 	github.com/mattn/go-isatty v0.0.20 // indirect
